@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Important Message for You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="passcode-screen" class="screen active">
+            <h2 class="title">🔐 Enter Our Secret Date Code</h2>
+            <div class="illustration-placeholder">
+                <p>🌸 CODE  IS OUR FIRST MEETING !</p>
+            </div>
+            <div class="keypad">
+                <div id="display-code" class="display-code">_ _ _ _</div>
+                <div class="buttons-grid">
+                    <button class="keypad-btn" data-value="1">1</button>
+                    <button class="keypad-btn" data-value="2">2</button>
+                    <button class="keypad-btn" data-value="3">3</button>
+                    <button class="keypad-btn" data-value="4">4</button>
+                    <button class="keypad-btn" data-value="5">5</button>
+                    <button class="keypad-btn" data-value="6">6</button>
+                    <button class="keypad-btn" data-value="7">7</button>
+                    <button class="keypad-btn" data-value="8">8</button>
+                    <button class="keypad-btn" data-value="9">9</button>
+                    <button id="clear-btn" class="keypad-btn clear-btn">Clear</button>
+                    <button id="enter-btn" class="keypad-btn enter-btn">Enter</button>
+                    <button class="keypad-btn" data-value="0">0</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="proposal-screen" class="screen">
+            <h2 class="title">To My Dearest Love...</h2>
+            
+            <div id="envelope-wrapper">
+                <div id="envelope-flap" class="envelope-flap-closed"></div>
+                <div id="envelope-body" class="envelope-body-closed">
+                    <div class="heart-seal">💖</div>
+                </div>
+            </div>
+
+            <div id="message-content" class="hidden message-scroll">
+                <div class="letter">
+                    <p class="greeting">Dearest [SHAHNAWAZ (Babu)],</p>
+                    <p> I can hardly believe it's been a full year since we started this journey , and every single day with you feels like a gift.</p>
+                    <p> You're not just my boyfriend you're my bestfriend , my favorite comedian , and my personal cheerleader. </p>
+                    <p> I WILL ALWAYS CLAP LOUDEST FOR YOU 💌💋 </p>
+                    <P> YOU'RE THE MOST AMAZING SOUL , I EVER MET !</P>
+
+                    <p>Since the moment we met, you have brought so much light, laughter, and comfort into my life. Every silly joke, every shared secret, every quiet evening we spend together is a reminder of how lucky I am to have found my person.</p>
+                    <p>You make the ordinary moments extraordinary, thanku for all the unforgettable memories we've made.</p>
+                    <p class="question">So, to celebrate our beautiful journey ...</p>
+                    <p class="question-bold">will you love me forever ?</p>
+                    <p class="signature">Forever yours,<br>[Saniaa]</p>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="yes-btn" class="action-btn yes-btn">YES!❤</button>
+                    <button id="no-btn" class="action-btn no-btn">Absolutely, let's go! 🥳</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="final-screen" class="screen final-celebration">
+             <h1 class="final-title">🎉 TO MY LOVE 🎉</h1>
+             <p class="final-text"> Because you mean the absolute world to me!</p>
+              <p class="final-text"> so our movie date is set🎉 </p>
+
+             <p class="final-signature">Love you always!</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
